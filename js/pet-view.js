@@ -26,8 +26,10 @@ class PetView {
   _loadImage(state) {
     this.images[state] = null;
     const img = new Image();
-    img.onload = () => { this.images[state] = img; };
-    img.src = 'assets/' + state + '.png?v=3';
+    const done = () => { this.images[state] = img; };
+    img.onload = done;
+    img.src = 'assets/' + state + '.png?v=' + Date.now();
+    if (img.complete) done();
   }
 
   resize() {
