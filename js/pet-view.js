@@ -24,12 +24,11 @@ class PetView {
   }
 
   _loadImage(state) {
-    this.images[state] = null;
     const img = new Image();
-    const done = () => { this.images[state] = img; };
-    img.onload = done;
+    img.onload = () => { this.images[state] = img; };
+    img.onerror = () => { console.warn('img fail:', state); };
     img.src = 'assets/' + state + '.png?v=' + Date.now();
-    if (img.complete) done();
+    if (img.complete && img.naturalWidth > 0) this.images[state] = img;
   }
 
   resize() {
