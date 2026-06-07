@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="小团子">
+  <meta name="theme-color" content="#0d0221">
+  <title>小团子 — 桌面宠物</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="container">
+    <div class="header">
+      <div class="title-row">
+        <span class="pet-name" id="pet-name">小团子</span>
+        <span class="mood-emoji" id="mood-emoji">😊</span>
+      </div>
+      <div class="age-badge">年龄：<span id="pet-age">0 小时</span></div>
+    </div>
+
+    <div class="pet-stage">
+      <canvas id="pet-canvas"></canvas>
+    </div>
+
+    <div class="status-card">
+      <div class="bar-row">
+        <span class="bar-icon">🍖</span>
+        <span class="bar-label">饱腹</span>
+        <div class="bar-track"><div id="hunger-bar" class="bar-fill good" style="width:100%"></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-icon">🎾</span>
+        <span class="bar-label">心情</span>
+        <div class="bar-track"><div id="mood-bar" class="bar-fill good" style="width:100%"></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-icon">⚡</span>
+        <span class="bar-label">精力</span>
+        <div class="bar-track"><div id="energy-bar" class="bar-fill good" style="width:100%"></div></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="btn-feed" class="btn btn-feed">
+        <span class="icon">🍖</span><span class="label">喂食</span>
+      </button>
+      <button id="btn-play" class="btn btn-play">
+        <span class="icon">🎾</span><span class="label">玩耍</span>
+      </button>
+      <button id="btn-sleep" class="btn btn-sleep">
+        <span class="icon">😴</span><span class="label">睡觉</span>
+      </button>
+    </div>
+
+    <div class="footer">
+      <button id="btn-rename" class="btn-small">✏️ 改名</button>
+      <button id="btn-reset" class="btn-small">🔄 重置</button>
+    </div>
+  </div>
+
+  <div id="speech-bubble" class="speech-bubble"></div>
+  <div id="toast" class="toast"></div>
+
+  <button id="btn-tts" class="btn-tts" title="语音播报">🔇</button>
+
+  <script src="/js/pet-storage.js"></script>
+  <script src="/js/pet-model.js"></script>
+  <script src="/js/pet-spirituality.js"></script>
+  <script src="/js/bg-view.js"></script>
+  <script src="/js/pet-view.js?v=3"></script>
+  <script src="/js/pet-interaction.js"></script>
+  <script src="/js/pet-dialogue.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
