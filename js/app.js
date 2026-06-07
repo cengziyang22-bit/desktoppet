@@ -237,7 +237,7 @@ class App {
       this.lastNotify = now;
       new Notification(this.pet.name + ' 需要你！', {
         body: '快回来：' + dangers.join('，') + '！',
-        icon: '/assets/icon-192.png',
+        icon: 'assets/icon-192.png',
         tag: 'pet-needs'
       });
     }
@@ -260,7 +260,7 @@ class App {
 }
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/sw.js').catch(() => {});
+  navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 
 window.addEventListener('DOMContentLoaded', () => {

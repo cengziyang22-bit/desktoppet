@@ -1,19 +1,19 @@
 const CACHE_NAME = 'desktop-pet-v2';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/css/style.css',
-  '/js/pet-storage.js',
-  '/js/pet-model.js',
-  '/js/pet-spirituality.js',
-  '/js/pet-view.js',
-  '/js/pet-interaction.js',
-  '/js/pet-dialogue.js',
-  '/js/bg-view.js',
-  '/js/app.js',
-  '/manifest.json',
-  '/assets/icon-192.png',
-  '/assets/icon-512.png'
+  './',
+  './index.html',
+  './css/style.css',
+  './js/pet-storage.js',
+  './js/pet-model.js',
+  './js/pet-spirituality.js',
+  './js/pet-view.js',
+  './js/pet-interaction.js',
+  './js/pet-dialogue.js',
+  './js/bg-view.js',
+  './js/app.js',
+  './manifest.json',
+  './assets/icon-192.png',
+  './assets/icon-512.png'
 ];
 
 self.addEventListener('install', event => {
